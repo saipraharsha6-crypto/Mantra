@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic SEO Metadata -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tour Packages & Destinations | RoamWild</title>
+  <meta name="description" content="Browse our hand-crafted travel packages. Filter by adventure, beach escapes, cultural experiences, or luxury retreats. Find your next premium destination.">
+  <meta name="keywords" content="travel packages, tour filter, adventure travel, beach resorts, cultural tours, safari packages, luxury travel deals">
+  <meta name="author" content="RoamWild Travel Agency">
+  
+  <!-- FontAwesome Icons & Stylesheet -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 1. Header Navigation Bar -->
+  <header class="header-nav">
+    <div class="nav-container">
+      <div class="logo-wrapper">
+        <a href="index.html">
+          <i class="fa-solid fa-compass"></i> Roam<span>Wild</span>
+        </a>
+      </div>
+      
+      <!-- Hamburger Icon for Mobile -->
+      <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Nav Links -->
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="packages.html" class="active">Packages</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <div class="nav-cta">
+          <a href="contact.html" class="btn btn-teal">Book Now</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 2. Page Banner -->
+  <main>
+    <section class="page-banner" style="background-image: url('https://images.unsplash.com/photo-1527631746610-bca00a040d60?q=80&w=1600&auto=format&fit=crop');">
+      <div class="page-banner-content">
+        <h1>Hand-Crafted Travel Packages</h1>
+        <p>Expertly curated itineraries tailored to your unique sense of adventure.</p>
+      </div>
+    </section>
+
+    <!-- 3. Packages Filter Section -->
+    <section class="packages-section">
+      <div class="container">
+        <h2 class="section-title">Explore by Travel Style</h2>
+        <p class="section-subtitle">Filter our signature packages to find the experience that speaks to you.</p>
+
+        <!-- Dynamic Filter Controls -->
+        <div class="packages-filter">
+          <button class="filter-btn active" data-filter="all">All Packages</button>
+          <button class="filter-btn" data-filter="adventure">Adventure</button>
+          <button class="filter-btn" data-filter="beach">Beach Escape</button>
+          <button class="filter-btn" data-filter="cultural">Cultural</button>
+          <button class="filter-btn" data-filter="luxury">Luxury</button>
+        </div>
+
+        <!-- Packages Grid -->
+        <div class="packages-grid">
+          <!-- Card 1 (Cultural - Kyoto) -->
+          <article class="dest-card package-card" data-category="cultural">
+            <div class="dest-image">
+              <span class="dest-badge">Cultural</span>
+              <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=600&auto=format&fit=crop" alt="Traditional Japanese pagoda in Kyoto surrounded by autumn foliage" loading="lazy">
+            </div>
+            <div class="dest-info">
+              <div class="dest-meta">
+                <span><i class="fa-regular fa-clock"></i> 8 Days / 7 Nights</span>
+                <span><i class="fa-solid fa-star" style="color: gold;"></i> 4.9 (124 reviews)</span>
+              </div>
+              <h3>Kyoto Imperial Heritage</h3>
+              <p>Explore historic wooden temples, walk through vermilion Torii gates, learn the art of calligraphy, and stay in traditional ryokans.</p>
+              <div class="dest-footer">
+                <div class="dest-price">From <strong>$1,850</strong></div>
+                <a href="contact.html?dest=kyoto" class="btn btn-teal" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 (Luxury - Santorini) -->
+          <article class="dest-card package-card" data-category="luxury">
+            <div class="dest-image">
+              <span class="dest-badge">Luxury</span>
+              <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=600&auto=format&fit=crop" alt="Scenic view of Santorini white buildings with blue domes overlooking the sea" loading="lazy">
+            </div>
+            <div class="dest-info">
+              <div class="dest-meta">
+                <span><i class="fa-regular fa-clock"></i> 6 Days / 5 Nights</span>
+                <span><i class="fa-solid fa-star" style="color: gold;"></i> 4.8 (98 reviews)</span>
+              </div>
+              <h3>Santorini Sunsets</h3>
+              <p>Relax in cliffside suites with private infinity pools, embark on a private catamaran sunset cruise, and enjoy wine tasting in ancient volcanic vineyards.</p>
+              <div class="dest-footer">
+                <div class="dest-price">From <strong>$2,200</strong></div>
+                <a href="contact.html?dest=santorini" class="btn btn-teal" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 (Adventure - Swiss Alps) -->
+          <article class="dest-card package-card" data-category="adventure">
+            <div class="dest-image">
+              <span class="dest-badge">Adventure</span>
+              <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=600&auto=format&fit=crop" alt="Majestic snowy peaks of the Swiss Alps rising above green valleys" loading="lazy">
+            </div>
+            <div class="dest-info">
+              <div class="dest-meta">
+                <span><i class="fa-regular fa-clock"></i> 8 Days / 7 Nights</span>
+                <span><i class="fa-solid fa-star" style="color: gold;"></i> 4.9 (112 reviews)</span>
+              </div>
+              <h3>Swiss Alps Trekking</h3>
+              <p>Hike through pristine alpine trails beneath the Matterhorn, cross high-altitude suspension bridges, and rest in cozy mountain lodges.</p>
+              <div class="dest-footer">
+                <div class="dest-price">From <strong>$2,800</strong></div>
+                <a href="contact.html?dest=swiss-alps" class="btn btn-teal" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 (Beach - Bora Bora) -->
+          <article class="dest-card package-card" data-category="beach">
+            <div class="dest-image">
+              <span class="dest-badge">Beach Escape</span>
+              <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?q=80&w=600&auto=format&fit=crop" alt="Pristine white sand beach in Bora Bora with overwater bungalows and turquoise water" loading="lazy">
+            </div>
+            <div class="dest-info">
+              <div class="dest-meta">
+                <span><i class="fa-regular fa-clock"></i> 6 Days / 5 Nights</span>
+                <span><i class="fa-solid fa-star" style="color: gold;"></i> 5.0 (84 reviews)</span>
+              </div>
+              <h3>Bora Bora Bungalows</h3>
+              <p>Experience the ultimate overwater luxury bungalows, paddleboard in turquoise lagoons, and enjoy private candlelit dinners on the beach.</p>
+              <div class="dest-footer">
+                <div class="dest-price">From <strong>$4,500</strong></div>
+                <a href="contact.html?dest=bora-bora" class="btn btn-teal" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 (Adventure - Patagonia) -->
+          <article class="dest-card package-card" data-category="adventure">
+            <div class="dest-image">
+              <span class="dest-badge">Adventure</span>
+              <img src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?q=80&w=600&auto=format&fit=crop" alt="Jagged granite peaks of Torres del Paine in Patagonia rising above lakes" loading="lazy">
+            </div>
+            <div class="dest-info">
+              <div class="dest-meta">
+                <span><i class="fa-regular fa-clock"></i> 9 Days / 8 Nights</span>
+                <span><i class="fa-solid fa-star" style="color: gold;"></i> 4.9 (76 reviews)</span>
+              </div>
+              <h3>Patagonia Wilderness</h3>
+              <p>Explore the dramatic granite peaks of Torres del Paine, hike alongside glowing blue glaciers, and kayak among floating icebergs.</p>
+              <div class="dest-footer">
+                <div class="dest-price">From <strong>$3,200</strong></div>
+                <a href="contact.html?dest=patagonia" class="btn btn-teal" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 (Beach - Maldives) -->
+          <article class="dest-card package-card" data-category="beach">
+            <div class="dest-image">
+              <span class="dest-badge">Beach Escape</span>
+              <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?q=80&w=600&auto=format&fit=crop" alt="Aerial view of a circular island in Maldives with white beaches and turquoise lagoons" loading="lazy">
+            </div>
+            <div class="dest-info">
+              <div class="dest-meta">
+                <span><i class="fa-regular fa-clock"></i> 7 Days / 6 Nights</span>
+                <span><i class="fa-solid fa-star" style="color: gold;"></i> 4.8 (143 reviews)</span>
+              </div>
+              <h3>Maldives Serenity</h3>
+              <p>Indulge in an all-inclusive eco-luxury island resort. Snorkel with manta rays, relax in top-tier spas, and enjoy pristine private beaches.</p>
+              <div class="dest-footer">
+                <div class="dest-price">From <strong>$3,800</strong></div>
+                <a href="contact.html?dest=maldives" class="btn btn-teal" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 7 (Cultural - Egypt) -->
+          <article class="dest-card package-card" data-category="cultural">
+            <div class="dest-image">
+              <span class="dest-badge">Cultural</span>
+              <img src="https://images.unsplash.com/photo-1539650116574-8efeb43e2750?q=80&w=600&auto=format&fit=crop" alt="The Great Pyramids of Giza rising out of the desert sands in Egypt" loading="lazy">
+            </div>
+            <div class="dest-info">
+              <div class="dest-meta">
+                <span><i class="fa-regular fa-clock"></i> 10 Days / 9 Nights</span>
+                <span><i class="fa-solid fa-star" style="color: gold;"></i> 4.9 (106 reviews)</span>
+              </div>
+              <h3>Ancient Egypt & Nile Cruise</h3>
+              <p>Stand before the Pyramids of Giza, explore temples in Luxor with a private Egyptologist, and cruise the Nile on a luxury ship.</p>
+              <div class="dest-footer">
+                <div class="dest-price">From <strong>$2,100</strong></div>
+                <a href="contact.html?dest=egypt" class="btn btn-teal" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 8 (Luxury - Serengeti) -->
+          <article class="dest-card package-card" data-category="luxury">
+            <div class="dest-image">
+              <span class="dest-badge">Luxury</span>
+              <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?q=80&w=600&auto=format&fit=crop" alt="A family of elephants walking across the golden grasses of the Serengeti savanna" loading="lazy">
+            </div>
+            <div class="dest-info">
+              <div class="dest-meta">
+                <span><i class="fa-regular fa-clock"></i> 7 Days / 6 Nights</span>
+                <span><i class="fa-solid fa-star" style="color: gold;"></i> 5.0 (92 reviews)</span>
+              </div>
+              <h3>Serengeti Safari</h3>
+              <p>Fly in a hot-air balloon over the wildebeest migration, rest in high-end tented suites, and embark on private game drives with master trackers.</p>
+              <div class="dest-footer">
+                <div class="dest-price">From <strong>$4,900</strong></div>
+                <a href="contact.html?dest=serengeti" class="btn btn-teal" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Book Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Accordion FAQs Section -->
+    <section class="faq-section">
+      <div class="container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Find answers to general questions about our booking process, custom requests, and package contents.</p>
+
+        <div class="faq-wrapper">
+          <!-- FAQ 1 -->
+          <div class="faq-item">
+            <div class="faq-header">
+              <h3>What is included in the package price?</h3>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-body">
+              <div class="faq-content">
+                Our base package prices include handpicked accommodations (typically 4-star or boutique hotels), airport transfers, local transportation, private guided sightseeing tours, entry fees to attractions, and daily breakfast. Flights and specialized dinners can be added by your custom travel designer.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item">
+            <div class="faq-header">
+              <h3>Can I customize the itineraries?</h3>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-body">
+              <div class="faq-content">
+                Absolutely! In fact, we encourage it. Every package shown is simply a template. When you click "Book Now" or contact us, our designers will work with you to modify hotel levels, add/remove days, choose specific activities, and accommodate any specific requests you might have.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item">
+            <div class="faq-header">
+              <h3>What is your booking and cancellation policy?</h3>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-body">
+              <div class="faq-content">
+                To secure your dates, we require a 25% deposit at booking. The remaining balance is due 45 days prior to departure. Cancellations made more than 60 days in advance receive a full refund minus a 5% handling fee. Cancellations made 30-60 days prior receive a 50% refund. Inside 30 days, deposits are non-refundable.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item">
+            <div class="faq-header">
+              <h3>Do you provide travel insurance?</h3>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-body">
+              <div class="faq-content">
+                Yes, we offer comprehensive travel protection policies in partnership with top insurers. Our policies cover trip cancellation, medical emergencies abroad, lost baggage, and trip delays. We strongly recommend adding travel protection to safeguard your plans.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3><i class="fa-solid fa-compass"></i> Roam<span>Wild</span></h3>
+          <p>We build tailored travel packages that capture the essence of destination exploration and premium luxury, while remaining responsible stewards of the environments we visit.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="packages.html">Tours & Packages</a></li>
+            <li><a href="gallery.html">Travel Gallery</a></li>
+            <li><a href="contact.html">Contact & Bookings</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul class="footer-links">
+            <li><a href="#">FAQ Guide</a></li>
+            <li><a href="#">Travel Insurance</a></li>
+            <li><a href="#">Visa Requirements</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul class="footer-contact-info">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>102 Adventure Parkway, Suite 500, Seattle, WA 98101, USA</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <span>+1 (800) 555-ROAM</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <span>explore@roamwildtours.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 RoamWild Travel Agency. All rights reserved. MANTRA 2026 Summer School Project.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

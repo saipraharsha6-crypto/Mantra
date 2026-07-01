@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic SEO Metadata -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Bookings | Plan Your Trip | RoamWild</title>
+  <meta name="description" content="Get in touch with RoamWild's travel designers. Submit our custom booking form to plan your next bespoke adventure. View our location map and contact details.">
+  <meta name="keywords" content="book travel tour, contact travel agency, travel inquiry form, holiday booking, custom itinerary request, travel office location">
+  <meta name="author" content="RoamWild Travel Agency">
+  
+  <!-- FontAwesome Icons & Stylesheet -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 1. Header Navigation Bar -->
+  <header class="header-nav">
+    <div class="nav-container">
+      <div class="logo-wrapper">
+        <a href="index.html">
+          <i class="fa-solid fa-compass"></i> Roam<span>Wild</span>
+        </a>
+      </div>
+      
+      <!-- Hamburger Icon for Mobile -->
+      <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Nav Links -->
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="packages.html">Packages</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="active">Contact</a>
+        <div class="nav-cta">
+          <a href="contact.html" class="btn btn-teal">Book Now</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 2. Page Banner -->
+  <main>
+    <section class="page-banner" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop');">
+      <div class="page-banner-content">
+        <h1>Start Planning Your Journey</h1>
+        <p>Our custom travel designers are ready to curate your ultimate getaway experience.</p>
+      </div>
+    </section>
+
+    <!-- 3. Contact & Booking Layout -->
+    <section class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Left Column: Info Cards & Map -->
+          <div class="contact-info-column">
+            <h2>Get in Touch</h2>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">Have questions about our tours or want to speak directly to a travel coordinator? Reach out via any of the channels below.</p>
+            
+            <!-- Address Card -->
+            <div class="contact-info-card">
+              <div class="contact-info-icon">
+                <i class="fa-solid fa-map-location-dot"></i>
+              </div>
+              <div class="contact-info-details">
+                <h3>Our Headquarters</h3>
+                <p>102 Adventure Parkway, Suite 500, Seattle, WA 98101, USA</p>
+              </div>
+            </div>
+
+            <!-- Phone Card -->
+            <div class="contact-info-card">
+              <div class="contact-info-icon">
+                <i class="fa-solid fa-phone-volume"></i>
+              </div>
+              <div class="contact-info-details">
+                <h3>Call Our Coordinators</h3>
+                <p>Mon - Fri: 8:00 AM - 6:00 PM EST</p>
+                <p style="font-weight: 600; color: var(--secondary-teal); margin-top: 0.25rem;">+1 (800) 555-ROAM</p>
+              </div>
+            </div>
+
+            <!-- Email Card -->
+            <div class="contact-info-card">
+              <div class="contact-info-icon">
+                <i class="fa-solid fa-envelope-open-text"></i>
+              </div>
+              <div class="contact-info-details">
+                <h3>General Enquiries</h3>
+                <p>Send us an email and we will respond within 24 hours.</p>
+                <p style="font-weight: 600; color: var(--secondary-teal); margin-top: 0.25rem;">explore@roamwildtours.com</p>
+              </div>
+            </div>
+
+            <!-- Interactive OpenStreetMap Embed -->
+            <div class="map-container">
+              <iframe 
+                title="RoamWild Office Location Map" 
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-122.3482%2C47.6015%2C-122.3282%2C47.6185&amp;layer=mapnik&amp;marker=47.6101%2C-122.3382" 
+                loading="lazy">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Right Column: Booking/Enquiry Form -->
+          <div class="contact-form-card">
+            <h2>Custom Journey Request</h2>
+            <p>Tell us about your dream trip, and we'll design a customized itinerary drafts for you.</p>
+            
+            <form id="bookingForm" class="booking-form" novalidate>
+              <!-- Name Input -->
+              <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" placeholder="John Doe" required>
+                <span class="error-message">Please enter your full name (minimum 3 characters).</span>
+              </div>
+
+              <!-- Email Input -->
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                <span class="error-message">Please enter a valid email address.</span>
+              </div>
+
+              <!-- Phone Input -->
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="(206) 555-0199" required>
+                <span class="error-message">Please enter a valid telephone number (8-15 digits).</span>
+              </div>
+
+              <!-- Travel Date -->
+              <div class="form-group">
+                <label for="travelDate">Departure Date</label>
+                <input type="date" id="travelDate" name="travelDate" required>
+                <span class="error-message">Please choose a departure date in the future.</span>
+              </div>
+
+              <!-- Destination Dropdown -->
+              <div class="form-group">
+                <label for="destination">Selected Destination</label>
+                <select id="destination" name="destination" required>
+                  <option value="" disabled selected>Select a destination</option>
+                  <option value="kyoto">Kyoto Imperial Heritage ($1,850)</option>
+                  <option value="santorini">Santorini Sunsets ($2,200)</option>
+                  <option value="amalfi">Amalfi Coast Explorer ($2,450)</option>
+                  <option value="swiss-alps">Swiss Alps Trekking ($2,800)</option>
+                  <option value="bora-bora">Bora Bora Bungalows ($4,500)</option>
+                  <option value="patagonia">Patagonia Wilderness ($3,200)</option>
+                  <option value="maldives">Maldives Serenity ($3,800)</option>
+                  <option value="egypt">Ancient Egypt & Nile Cruise ($2,100)</option>
+                  <option value="serengeti">Serengeti Safari ($4,900)</option>
+                </select>
+                <span class="error-message">Please select a package destination.</span>
+              </div>
+
+              <!-- Guest Count -->
+              <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <input type="number" id="guests" name="guests" min="1" max="20" value="2" required>
+                <span class="error-message">Please enter at least 1 guest.</span>
+              </div>
+
+              <!-- Special Requests Textarea -->
+              <div class="form-group full-width">
+                <label for="comments">Special Accommodations / Requests</label>
+                <textarea id="comments" name="comments" placeholder="Describe dietary restrictions, specific hiking levels, interest in private tours, or custom date ranges..."></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="btn btn-teal">Submit Journey Request</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Success Overlay Modal -->
+    <div id="successModal" class="success-modal" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+      <div class="success-card">
+        <div class="success-icon">
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <h3 id="successTitle">Booking Proposal Sent!</h3>
+        <p>Thank you for submitting your custom journey request to RoamWild. Our design team will compile a custom proposal drafts and contact you within 24 business hours.</p>
+        
+        <!-- Confirmation Summary -->
+        <div id="confirmationDetails">
+          <!-- Dynamically populated by JS -->
+        </div>
+
+        <button id="closeSuccess" class="btn btn-teal">Go Back to Site</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- 5. Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3><i class="fa-solid fa-compass"></i> Roam<span>Wild</span></h3>
+          <p>We build tailored travel packages that capture the essence of destination exploration and premium luxury, while remaining responsible stewards of the environments we visit.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="packages.html">Tours & Packages</a></li>
+            <li><a href="gallery.html">Travel Gallery</a></li>
+            <li><a href="contact.html">Contact & Bookings</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul class="footer-links">
+            <li><a href="#">FAQ Guide</a></li>
+            <li><a href="#">Travel Insurance</a></li>
+            <li><a href="#">Visa Requirements</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul class="footer-contact-info">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>102 Adventure Parkway, Suite 500, Seattle, WA 98101, USA</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <span>+1 (800) 555-ROAM</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <span>explore@roamwildtours.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 RoamWild Travel Agency. All rights reserved. MANTRA 2026 Summer School Project.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
